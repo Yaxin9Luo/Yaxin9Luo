@@ -9,7 +9,7 @@
       "venue": "arXiv 2026",
       "role": "first author",
       "focus": "Meta-harness optimization for long-horizon agentic design: editable posters, slides, webpages and videos.",
-      "fallback_stars": 261
+      "fallback_stars": 262
     },
     {
       "phase": "03 · Post-training",
@@ -25,7 +25,7 @@
       "venue": "NeurIPS 2025",
       "role": "first author",
       "focus": "Interactive web benchmark for multimodal LLM agents: 20 CAPTCHA types, 225 tasks.",
-      "fallback_stars": 96
+      "fallback_stars": 97
     },
     {
       "phase": "02 · Eval",
